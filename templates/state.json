@@ -1,0 +1,63 @@
+{
+  "_notes": {
+    "about": "One file per character. scripts/scoreboard.py reads it. Keys starting with _ are ignored.",
+    "stage": "The stage in progress: concept, shape, finish, rig-animation, skills, lineup or done.",
+    "out_of_scope": "Critics this character will never be judged by, from the scope in project.md: any of design, technical, animation, skills, lineup. The scoreboard shows them as n/a. Leave it out, or empty, when every stage applies.",
+    "cuts and floors": "Copied from project.md. Leave one out to use the default.",
+    "reviews": "One list per critic: design, technical, animation, skills, lineup. Append a round every time a critic scores; never edit an old round.",
+    "score": "The critic's average, as given. Do not round it up.",
+    "lowest": "The weakest item of that round and its score. It is checked against the floor.",
+    "hard_limits": "Technical critic only: false if any hard limit failed.",
+    "assessed_by": "critic for an independent subagent, self when there was none.",
+    "decisions": "What the person decided about a stage below the cut. status: accepted or pending. note: free text shown on the scoreboard.",
+    "spend": "cap in the unit named. Every paid action goes in the ledger, including retries that cost nothing (amount 0)."
+  },
+  "character": "Lantern Fox",
+  "stage": "rig-animation",
+  "level": "Game",
+  "out_of_scope": [],
+  "cuts": { "design": 8.0, "technical": 7.0, "animation": 7.0, "skills": 7.0, "lineup": 8.0 },
+  "floors": { "design": 7.0, "animation": 6.5, "skills": 6.5, "lineup": 7.0 },
+  "reviews": {
+    "design": [
+      {
+        "round": 1,
+        "date": "2026-01-12",
+        "score": 7.4,
+        "lowest": { "item": "face", "score": 6.0 },
+        "report": "review/design-r1.md",
+        "assessed_by": "critic"
+      },
+      {
+        "round": 2,
+        "date": "2026-01-12",
+        "score": 8.1,
+        "lowest": { "item": "back", "score": 7.5 },
+        "report": "review/design-r2.md",
+        "assessed_by": "critic"
+      }
+    ],
+    "technical": [
+      {
+        "round": 1,
+        "date": "2026-01-12",
+        "score": 7.2,
+        "hard_limits": true,
+        "report": "review/technical-r1.md",
+        "assessed_by": "critic"
+      }
+    ],
+    "animation": [],
+    "skills": [],
+    "lineup": []
+  },
+  "decisions": {},
+  "spend": {
+    "cap": 200,
+    "unit": "credits",
+    "ledger": [
+      { "date": "2026-01-12", "what": "model from front and back drawings", "why": "stage 2", "amount": 55 },
+      { "date": "2026-01-12", "what": "free retry, softer face", "why": "stage 2", "amount": 0 }
+    ]
+  }
+}
